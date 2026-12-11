@@ -2,7 +2,7 @@
 
 > KEEN Intelligent Systems, by Keenan Gan, automates the manual admin small businesses in Singapore do by hand, on the tools they already use, and runs it.
 
-KEEN Intelligent Systems, founded by Keenan Gan, automates the manual, repetitive work small businesses in Singapore still do by hand, on the tools they already use, and runs it for them. In the back office: invoicing, scheduling, staff pay and month-end. With customers: reminders, attendance, bookings, progress reports and bills. KEEN also builds company brains, a business's records and know-how in one place. Owners get back to selling and growing. First built for CPID, the family's art school in Bali.
+KEEN Intelligent Systems, founded by Keenan Gan, automates the manual, repetitive work small businesses in Singapore still do by hand, on the tools they already use, and runs it for them. In the back office: invoicing, scheduling, staff pay and month-end. With customers: reminders, attendance, bookings, progress reports and bills. KEEN also builds company brains, a business's records and know-how in one place. Owners get back to selling and growing. First built for CPID, the family's online global design institute.
 
 - Founder: Keenan Gan
 - Serves: small businesses in Singapore (tuition and enrichment centres, studios, agencies, clinics, shops, and one-person practices such as tutors and coaches). Works remotely.
@@ -24,4 +24,4 @@ KEEN Intelligent Systems, founded by Keenan Gan, automates the manual, repetitiv
 ## Pages
 
 - [Home](https://keenanlukegan.github.io/): what KEEN automates, how it works, prices, FAQ
-- [Case study: CPID and Terence](https://keenanlukegan.github.io/cpid-and-terence.html): an art school in Bali and a tutor in Singapore, same method
+- [Case study: CPID and Terence](https://keenanlukegan.github.io/cpid-and-terence.html): an online design institute and a tutor in Singapore, same method

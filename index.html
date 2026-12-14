@@ -425,11 +425,11 @@ p{margin:0;text-wrap:pretty}
 /* ---------- from Keenan ---------- */
 .keenan{position:relative;isolation:isolate;overflow:hidden;background:var(--band);border-block:1px solid var(--line)}
 .keenan .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px);align-items:center}
-.keenan-art{position:relative;aspect-ratio:1/1.02;max-width:420px;width:100%}
+.keenan-art{position:relative;aspect-ratio:4/5;max-width:400px;width:100%}
 .keenan-art .arc{position:absolute;border-radius:50%;z-index:-1}
 .keenan-art .arc--peach{width:150%;aspect-ratio:1;left:-55%;top:-38%;background:var(--wash)}
 .keenan-art .arc--sage{width:120%;aspect-ratio:1;left:-40%;bottom:-62%;background:var(--sage-soft)}
-.keenan-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.keenan-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:999px 999px 28px 28px}
 .keenan-copy p{max-width:34em}
 .keenan-copy p+p{margin-top:16px}
 .keenan-copy .pull{font-size:clamp(1.15rem,.95rem + .6vw,1.45rem);font-weight:300;color:var(--forest);line-height:1.45}
@@ -529,7 +529,7 @@ p{margin:0;text-wrap:pretty}
   .proof .cmp-head .tag{font-size:.75rem;letter-spacing:.06em}
   .seg{display:none}
   .seg-select{display:block}
-  .keenan-art{max-width:260px}
+  .keenan-art{max-width:280px}
   .steps,.offer-grid{grid-template-columns:1fr}
 }
 @media (max-width:560px){
@@ -814,10 +814,10 @@ p{margin:0;text-wrap:pretty}
 
   <section class="keenan sec" id="keenan" aria-labelledby="keenan-h">
     <div class="wrap">
-      <div class="keenan-art" aria-hidden="true">
-        <span class="arc arc--peach"></span>
-        <span class="arc arc--sage"></span>
-        <img src="assets/keen-k-cut.webp" alt="" width="520" height="720" loading="lazy">
+      <div class="keenan-art">
+        <span class="arc arc--peach" aria-hidden="true"></span>
+        <span class="arc arc--sage" aria-hidden="true"></span>
+        <img src="assets/keenan.jpg" alt="Keenan Gan, smiling, in a white shirt with a jacket over one shoulder" width="800" height="1000" loading="lazy">
       </div>
       <div class="keenan-copy">
         <h2 class="h2" id="keenan-h" style="margin-bottom:24px">Who is behind KEEN.</h2>

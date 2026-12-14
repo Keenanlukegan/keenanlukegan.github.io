@@ -35,4 +35,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://keenanlukegan.github.io/sitemap.xml
+Sitemap: https://keenanlukegan.com/sitemap.xml

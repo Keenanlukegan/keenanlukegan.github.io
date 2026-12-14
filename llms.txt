@@ -23,5 +23,5 @@ KEEN Intelligent Systems, founded by Keenan Gan, automates the manual, repetitiv
 
 ## Pages
 
-- [Home](https://keenanlukegan.github.io/): what KEEN automates, how it works, prices, FAQ
-- [Case study: CPID and Terence](https://keenanlukegan.github.io/cpid-and-terence.html): an online design institute and a tutor in Singapore, same method
+- [Home](https://keenanlukegan.com/): what KEEN automates, how it works, prices, FAQ
+- [Case study: CPID and Terence](https://keenanlukegan.com/cpid-and-terence.html): an online design institute and a tutor in Singapore, same method

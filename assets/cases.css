@@ -121,3 +121,6 @@ p{text-wrap:pretty}
   .fact{padding-left:0}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.go svg{transition:none}}
+.foot .contact{display:flex;align-items:center;gap:16px;margin:0}
+.foot .soc{display:inline-flex;padding:10px;margin:-10px}
+.foot .soc svg{width:20px;height:20px}

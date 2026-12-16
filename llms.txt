@@ -27,4 +27,4 @@ KEEN Intelligent Systems, founded by Keenan Gan, automates the manual, repetitiv
 - [Case studies](https://keenanlukegan.com/case-studies.html): three small businesses, before and after
 - [CPID](https://keenanlukegan.com/case-cpid.html): an online global design institute
 - [Terence](https://keenanlukegan.com/case-terence.html): a private tutor in Singapore
-- [A marketing agency](https://keenanlukegan.com/case-agency.html): month-end invoices and client chat updates, Singapore
+- [RHELIS, a marketing agency](https://keenanlukegan.com/case-agency.html): month-end invoices and client chat updates, Singapore
